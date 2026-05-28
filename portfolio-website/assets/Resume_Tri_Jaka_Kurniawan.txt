@@ -1,0 +1,65 @@
+================================================================================
+                       RESUME / CURRICULUM VITAE (CV)
+                            TRI JAKA KURNIAWAN
+================================================================================
+Lokasi: Sumatera Barat, Indonesia
+Email: trijakakurniawan1@gmail.com
+WhatsApp: +62 882-7085-6158
+GitHub: https://github.com/trijakakurniawan
+LinkedIn: https://www.linkedin.com/in/trijakakurniawan
+
+--------------------------------------------------------------------------------
+PROFIL PROFESIONAL
+--------------------------------------------------------------------------------
+Seorang profesional muda yang multitalenta dan adaptif, menggabungkan kekuatan 
+teknis dalam perancangan database relasional yang optimal dan desain UI/UX yang
+ergonomis di Figma, dengan keterampilan komunikasi verbal yang kuat (Public Speaking)
+serta jiwa kepemimpinan dan disiplin yang dibentuk dari dunia olahraga (Atletik).
+Bertekad untuk menyajikan solusi teknologi bernilai tinggi yang menyatukan logika,
+estetika, dan koordinasi tim yang unggul.
+
+--------------------------------------------------------------------------------
+KEAHLIAN UTAMA & TEKNOLOGI
+--------------------------------------------------------------------------------
+* Database Management: SQL, MySQL Database Schema, ERD Diagramming, 3NF Normalization
+* Design UI/UX: Figma Wireframing & Prototyping, Design System, Responsive Layout
+* Soft Skills: Public Speaking, IT Training, Team Leadership, Teamwork Coordination
+* Latar Belakang: Manajemen Atletik, Koordinasi Olahraga Regional
+
+--------------------------------------------------------------------------------
+RIWAYAT PENGALAMAN & PRESTASI
+--------------------------------------------------------------------------------
+1. Senior UI/UX & Database Specialist | Studi Independen & Freelance
+   (2024 - Sekarang)
+   * Merancang arsitektur database relasional berskala menengah untuk sistem
+     aplikasi e-commerce dan manajemen inventaris.
+   * Melakukan optimalisasi query SQL yang mempercepat pemrosesan data transaksi 
+     sebesar 30% melalui efisiensi index dan pemetaan tabel.
+   * Mendesain wireframe serta prototype antarmuka aplikasi seluler dengan 
+     prinsip user-centric design di Figma.
+
+2. Public Speaker & IT Trainer | Komunitas Teknologi & Kepemudaan
+   (2022 - 2024)
+   * Menjadi pembicara publik di 10+ seminar teknologi mahasiswa, mengenalkan
+     konsep dasar arsitektur data dan desain antarmuka.
+   * Melatih dan menginspirasi lebih dari 500+ anak muda untuk membangun
+     literasi digital dan meniti karir profesional di industri IT.
+
+3. Sports Coordinator & Team Leader | Asosiasi Atletik Regional
+   (2020 - 2022)
+   * Mengatur koordinasi operasional atletik, jadwal latihan, serta administrasi
+     tim olahraga wilayah.
+   * Membimbing kerja sama tim, kedisiplinan lapangan, serta kepemimpinan yang 
+     melahirkan kemenangan tim pada kompetisi tingkat regional.
+
+--------------------------------------------------------------------------------
+PENDIDIKAN & SERTIFIKASI
+--------------------------------------------------------------------------------
+* Sertifikat Kompetensi UI/UX Design & Prototyping - Figma Academy
+* Sertifikat Keahlian Relational Database Schema Design & SQL - Tech Institute
+* Pelatihan Kepemimpinan Organisasi & Public Speaking - Center of Communication
+
+================================================================================
+Dibuat secara profesional untuk melamar pekerjaan. Hubungi kontak di atas untuk 
+wawancara dan kolaborasi lebih lanjut.
+================================================================================

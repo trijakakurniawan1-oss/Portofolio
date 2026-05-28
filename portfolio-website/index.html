@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Profesional Tri Jaka Kurniawan - Ahli Database Relasional, Desainer UI/UX Figma, dan Pembicara Publik Berpengalaman.">
+  <title>Tri Jaka Kurniawan | Portofolio Kerja Profesional</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Cursor Glow Effect -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Background Decorative Shapes -->
+  <div class="bg-decor">
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    <div class="bg-shape bg-shape-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">TJK.</a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#skills" class="nav-link">Keahlian</a></li>
+        <li><a href="#experience" class="nav-link">Pengalaman</a></li>
+        <li><a href="#projects" class="nav-link">Proyek</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" title="Ganti Tema">
+            <span class="theme-toggle-icon" id="themeIcon">🌙</span>
+          </button>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content fade-in">
+      <div class="hero-image-wrapper">
+        <div class="hero-glow-ring"></div>
+        <div class="hero-image">
+          <img src="assets/images/profile.jpg" alt="Foto Profil Tri Jaka Kurniawan">
+        </div>
+      </div>
+
+      <p class="hero-eyebrow">Ready to Collaborate</p>
+      <h1 class="hero-title">
+        Halo, Saya <span class="gradient-text">Tri Jaka Kurniawan</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Spesialisasi dalam <span class="typing-text" id="typingText"></span>
+      </p>
+
+      <p class="hero-description">
+        Saya adalah talenta multitalenta yang menggabungkan kedisiplinan atletik, kekuatan berbicara di depan umum, serta keahlian teknis dalam merancang database relasional dan desain UI/UX. Bertekad memberikan solusi digital berkualitas tinggi untuk pertumbuhan bisnis Anda.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-folder-open"></i> Lihat Portofolio
+        </a>
+        <a href="assets/Resume_Tri_Jaka_Kurniawan.txt" class="btn btn-outline" download id="downloadResumeHero">
+          <i class="fas fa-download"></i> Unduh CV / Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2 class="section-title fade-in">Tentang Saya</h2>
+
+    <div class="about-content fade-in">
+      <p class="about-summary">
+        Menyatukan kekuatan logika biner dengan seni komunikasi yang efektif. Saya percaya bahwa setiap data terstruktur layak mendapatkan antarmuka yang indah, dan setiap sistem yang hebat memerlukan kepemimpinan tim yang tangguh.
+      </p>
+
+      <div class="about-grid">
+        <div class="glass-card about-card">
+          <div class="about-card-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Database & Engineering</h3>
+          <p>Merancang struktur database relasional teroptimasi, normalisasi data (ERD), serta menjamin integritas data demi performa aplikasi berkinerja tinggi.</p>
+        </div>
+
+        <div class="glass-card about-card">
+          <div class="about-card-icon">
+            <i class="fab fa-figma"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Menciptakan purwarupa website dan aplikasi seluler yang fungsional, ergonomis, serta estetis berbasis riset pengguna menggunakan Figma.</p>
+        </div>
+
+        <div class="glass-card about-card">
+          <div class="about-card-icon">
+            <i class="fas fa-microphone"></i>
+          </div>
+          <h3>Public Speaking & Teams</h3>
+          <p>Komunikasi efektif, presentasi publik yang meyakinkan, serta kolaborasi solid yang lahir dari pengalaman kepemimpinan lapangan dan dunia olahraga.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <h2 class="section-title fade-in">Keahlian Utama</h2>
+
+    <div class="skills-grid fade-in">
+      <div class="glass-card skill-card" data-skill="database">
+        <div class="skill-icon"><i class="fas fa-database" style="color: #6366f1;"></i></div>
+        <div class="skill-name">Database (SQL)</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="figma">
+        <div class="skill-icon"><i class="fab fa-figma" style="color: #f43f5e;"></i></div>
+        <div class="skill-name">Figma UI/UX</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="speaking">
+        <div class="skill-icon"><i class="fas fa-microphone" style="color: #06b6d4;"></i></div>
+        <div class="skill-name">Public Speaking</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="sports">
+        <div class="skill-icon"><i class="fas fa-running" style="color: #10b981;"></i></div>
+        <div class="skill-name">Sport Leadership</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="erd">
+        <div class="skill-icon"><i class="fas fa-sitemap" style="color: #f59e0b;"></i></div>
+        <div class="skill-name">ERD & Normalisasi</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="web">
+        <div class="skill-icon"><i class="fas fa-code" style="color: #8b5cf6;"></i></div>
+        <div class="skill-name">Web Development</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="presentation">
+        <div class="skill-icon"><i class="fas fa-chalkboard-teacher" style="color: #ec4899;"></i></div>
+        <div class="skill-name">Presentasi Bisnis</div>
+      </div>
+
+      <div class="glass-card skill-card" data-skill="teamwork">
+        <div class="skill-icon"><i class="fas fa-users" style="color: #14b8a6;"></i></div>
+        <div class="skill-name">Manajemen Tim</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section (NEW!) -->
+  <section class="experience" id="experience">
+    <h2 class="section-title fade-in">Riwayat & Pengalaman</h2>
+
+    <div class="timeline fade-in">
+      <!-- Item 1 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content">
+          <span class="timeline-date">2024 - Sekarang</span>
+          <h3>Senior UI/UX & Database Specialist</h3>
+          <span class="timeline-subtitle">Studi Independen & Freelance</span>
+          <p>Membantu merancang arsitektur database relasional terintegrasi serta mendesain antarmuka sistem aplikasi manajemen inventaris dan e-commerce. Berhasil meningkatkan kecepatan query database hingga 30% melalui efisiensi index dan rancangan relasi tabel yang optimal di Figma.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content">
+          <span class="timeline-date">2022 - 2024</span>
+          <h3>Public Speaker & IT Trainer</h3>
+          <span class="timeline-subtitle">Komunitas Teknologi & Kepemudaan</span>
+          <p>Menjadi fasilitator publik di berbagai kegiatan pelatihan kepemudaan, menyebarkan pemahaman literasi digital, desain grafis dasar, serta arsitektur database. Menginspirasi dan mengarahkan lebih dari 500+ mahasiswa untuk terjun ke dunia teknologi.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content">
+          <span class="timeline-date">2020 - 2022</span>
+          <h3>Sports Coordinator & Team Leader</h3>
+          <span class="timeline-subtitle">Asosiasi Atletik Regional</span>
+          <p>Mengelola jadwal latihan atlet, koordinasi divisi, serta membawahi relasi operasional tim olahraga tingkat wilayah. Menanamkan kerja keras, disiplin tinggi, serta taktik kerja sama tim yang tangguh yang terbukti melahirkan kesuksesan kejuaraan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Enhanced Category Filter) -->
+  <section class="projects" id="projects">
+    <h2 class="section-title fade-in">Proyek Terbaru</h2>
+
+    <!-- Project Category Filter Buttons (NEW!) -->
+    <div class="project-filters fade-in">
+      <button class="filter-btn active" data-filter="all">Semua Kategori</button>
+      <button class="filter-btn" data-filter="database">Database (SQL)</button>
+      <button class="filter-btn" data-filter="design">UI/UX Design</button>
+      <button class="filter-btn" data-filter="sports">Sports Management</button>
+    </div>
+
+    <div class="projects-grid fade-in">
+      <!-- Project 1 -->
+      <div class="glass-card project-card" data-category="sports">
+        <div class="project-img-wrapper">
+          <img src="assets/images/project1.jpg" alt="Manajemen Olahraga Pro" class="project-image">
+          <div class="project-overlay-glow"></div>
+        </div>
+        <div class="project-content">
+          <div>
+            <h3 class="project-title">Manajemen Olahraga Pro</h3>
+            <p class="project-description">
+              Aplikasi visualisasi statistik atletik terintegrasi, pemantau kebugaran berkala, serta modul koordinasi tim pelatih olahraga dengan panel analitik lengkap.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Database</span>
+              <span class="tag">Leadership</span>
+              <span class="tag">Analytics</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="glass-card project-card" data-category="database">
+        <div class="project-img-wrapper">
+          <img src="assets/images/project2.jpg" alt="Database E-Commerce" class="project-image">
+          <div class="project-overlay-glow"></div>
+        </div>
+        <div class="project-content">
+          <div>
+            <h3 class="project-title">Sistem Database E-Commerce</h3>
+            <p class="project-description">
+              Arsitektur database relasional berkinerja tinggi lengkap dengan rancangan ERD (Entity Relationship Diagram), normalisasi data 3NF, serta kueri transaksi yang aman dan cepat.
+            </p>
+            <div class="project-tags">
+              <span class="tag">MySQL</span>
+              <span class="tag">SQL Optimization</span>
+              <span class="tag">Database Schema</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fas fa-database"></i> Skema ERD</a>
+            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="glass-card project-card" data-category="design">
+        <div class="project-img-wrapper">
+          <img src="assets/images/project3.jpg" alt="Mobile App UI Design" class="project-image">
+          <div class="project-overlay-glow"></div>
+        </div>
+        <div class="project-content">
+          <div>
+            <h3 class="project-title">Mobile App UI Design</h3>
+            <p class="project-description">
+              Purwarupa antarmuka aplikasi seluler modern bertema gaya hidup sehat. Didesain menggunakan Figma dengan design system yang rapi dan terstandarisasi.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Figma Prototype</span>
+              <span class="tag">Wireframing</span>
+              <span class="tag">User Experience</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fab fa-figma"></i> Desain Figma</a>
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Mockup</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Formulir Floating & Info Kerja) -->
+  <section class="contact" id="contact">
+    <h2 class="section-title fade-in">Hubungi Saya</h2>
+
+    <div class="contact-layout fade-in">
+      <div class="contact-info">
+        <p style="margin-bottom: var(--spacing-md); line-height: 1.8;">
+          Tertarik untuk bekerja sama, mendiskusikan peluang proyek database, kolaborasi rancang UI/UX, atau mengundang saya sebagai pembicara? Silakan tinggalkan pesan melalui formulir atau kontak di bawah ini. Saya akan merespons sesegera mungkin.
+        </p>
+
+        <div class="contact-card-sub">
+          <div class="contact-icon-sub">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-details">
+            <span class="contact-label">Email</span>
+            <a href="mailto:trijakakurniawan1@gmail.com" class="contact-value">trijakakurniawan1@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-card-sub">
+          <div class="contact-icon-sub">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <div class="contact-details">
+            <span class="contact-label">WhatsApp</span>
+            <a href="https://wa.me/6288270856158" class="contact-value" target="_blank">+62 882-7085-6158</a>
+          </div>
+        </div>
+
+        <div class="contact-card-sub">
+          <div class="contact-icon-sub">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="contact-details">
+            <span class="contact-label">Lokasi</span>
+            <span class="contact-value">Sumatera Barat, Indonesia</span>
+          </div>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="social-links">
+          <a href="https://github.com/trijakakurniawan" class="social-link" title="GitHub" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/trijakakurniawan" class="social-link" title="LinkedIn" target="_blank">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://instagram.com/jackkrniawan_" class="social-link" title="Instagram" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form with Floating Labels -->
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="formName" class="form-input" placeholder=" " required autocomplete="name">
+          <label for="formName">Nama Lengkap</label>
+        </div>
+
+        <div class="form-group">
+          <input type="email" id="formEmail" class="form-input" placeholder=" " required autocomplete="email">
+          <label for="formEmail">Alamat Email</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" id="formSubject" class="form-input" placeholder=" " required>
+          <label for="formSubject">Subjek Pesan</label>
+        </div>
+
+        <div class="form-group">
+          <textarea id="formMessage" class="form-textarea" placeholder=" " required></textarea>
+          <label for="formMessage">Pesan Anda</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="btnKirimPesan">
+          <i class="fas fa-paper-plane"></i> Kirim Pesan
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="footer-text">
+      &copy; 2026 Portofolio Tri Jaka Kurniawan. Didesain dengan <i class="fas fa-heart" style="color: #ec4899;"></i> untuk Keperluan Profesional.
+    </p>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" id="scrollTopBtn" title="Scroll ke Atas">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
